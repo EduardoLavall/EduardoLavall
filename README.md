@@ -8,8 +8,6 @@
 
 `ACTION ROGUELITE` · `PIXEL ART` · `SOLO DEV` · `HTML5 / JS` · `IN DEVELOPMENT`
 
-<a href="https://eddxp.itch.io/ram"><img src="https://img.itch.zone/aW1nLzMzNzI2ODA4LnBuZw==/original/6IPFm6.png" width="100%" alt="Arte oficial de RAM Memory Echo"></a>
-
 **O passado luta ao seu lado.**
 
 Um roguelite de ação cyberpunk em pixel art. Humanidade extinta, memórias preservadas e CEOs transformados em chefes de um mundo dominado por IA. Desenvolvido individualmente por Eduardo Lavall Dias.
@@ -20,6 +18,62 @@ Um roguelite de ação cyberpunk em pixel art. Humanidade extinta, memórias pre
 - **Fusões de memórias:** combina emoções para criar habilidades e builds diferentes.
 - **Combate e exploração procedural:** inimigos, biomas, inventário espacial e chefes com mecânicas únicas.
 - **Do navegador ao produto comercial:** o projeto nasceu na Zero 2 One JAM #02 e está em desenvolvimento ativo.
+
+### 7 biomas reworkados
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/cyber-forest.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/cyber-forest.webp" alt="Cyber Forest — gameplay real do RAM" width="100%"></a><br><strong>Cyber Forest</strong></td>
+    <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/machine-graveyard.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/machine-graveyard.webp" alt="Machine Graveyard — gameplay real do RAM" width="100%"></a><br><strong>Machine Graveyard</strong></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/flooded-archive.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/flooded-archive.webp" alt="Flooded Archive — gameplay real do RAM" width="100%"></a><br><strong>Flooded Archive</strong></td>
+    <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/silicon-desert.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/silicon-desert.webp" alt="Silicon Desert — gameplay real do RAM" width="100%"></a><br><strong>Silicon Desert</strong></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/ghost-city.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/ghost-city.webp" alt="Ghost City — gameplay real do RAM" width="100%"></a><br><strong>Ghost City</strong></td>
+    <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/frozen-network.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/frozen-network.webp" alt="Frozen Network — gameplay real do RAM" width="100%"></a><br><strong>Frozen Network</strong></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/infernal-foundry.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/infernal-foundry.webp" alt="Infernal Foundry — gameplay real do RAM" width="100%"></a><br><strong>Infernal Foundry</strong></td>
+    <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/boss-jensung.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/boss-jensung.webp" alt="Jensung — Boss — gameplay real do RAM" width="100%"></a><br><strong>Jensung — Boss</strong></td>
+  </tr>
+</table>
+
+### Sistemas e interfaces
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/inventory.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/inventory.webp" alt="Inventário e equipamentos — gameplay real do RAM" width="100%"></a><br><strong>Inventário e equipamentos</strong></td>
+    <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/memory-fusion.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/memory-fusion.webp" alt="Fusão de RAMs — gameplay real do RAM" width="100%"></a><br><strong>Fusão de RAMs</strong></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/lootbox-jackpot.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/lootbox-jackpot.webp" alt="Lootbox · Jackpot — gameplay real do RAM" width="100%"></a><br><strong>Lootbox · Jackpot</strong></td>
+    <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/shop.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/shop.webp" alt="Loja e economia — gameplay real do RAM" width="100%"></a><br><strong>Loja e economia</strong></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/inventory-full.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/inventory-full.webp" alt="Gerenciamento da mochila — gameplay real do RAM" width="100%"></a><br><strong>Gerenciamento da mochila</strong></td>
+    <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/level-up.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/level-up.webp" alt="Level up · Escolha de chips — gameplay real do RAM" width="100%"></a><br><strong>Level up · Escolha de chips</strong></td>
+  </tr>
+</table>
+
+<details>
+<summary><strong>▶ GIFs de gameplay e mecânicas</strong></summary>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/echo-combat.gif"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/echo-combat.gif" alt="Memory Echo em combate — gameplay real do RAM" width="100%"></a><br><strong>Memory Echo em combate</strong></td>
+    <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/lootbox-opening.gif"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/lootbox-opening.gif" alt="Abertura da lootbox — gameplay real do RAM" width="100%"></a><br><strong>Abertura da lootbox</strong></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/inventory-fusion.gif"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/inventory-fusion.gif" alt="Fusão de chips — gameplay real do RAM" width="100%"></a><br><strong>Fusão de chips</strong></td>
+    <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/boss-fight.gif"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/boss-fight.gif" alt="Boss fight — gameplay real do RAM" width="100%"></a><br><strong>Boss fight</strong></td>
+  </tr>
+</table>
+
+</details>
+
+**[Ver galeria completa no portfólio](https://eduardolavall.github.io/portfolio/#ram-gallery)**
 
 ### Mais gameplay do rework
 
