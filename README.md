@@ -1,27 +1,43 @@
+# RAM MEMORY ECHO
+
+**O passado luta ao seu lado.**
+
+> Um roguelite de ação cyberpunk em pixel art. Humanidade extinta, memórias preservadas e CEOs transformados em chefes de um mundo dominado por IA. Desenvolvido individualmente por Eduardo Lavall Dias.
+
+<a href="https://www.youtube.com/watch?v=Vp4nKaWDpWs"><img src="https://i.ytimg.com/vi/Vp4nKaWDpWs/hqdefault.jpg" width="100%" alt="Assista à gameplay mais recente de RAM Memory Echo — Criei um jogo em que a IA transforma CEOs em monstros"></a>
+
+### [▶ ASSISTA À GAMEPLAY ATUALIZADA — 2 MIN](https://www.youtube.com/watch?v=Vp4nKaWDpWs)
+
+**[Jogar o protótipo gratuito](https://eddxp.itch.io/ram) · [Explorar os sistemas do RAM](https://eduardolavall.github.io/portfolio/game-designer.html#ram) · [Acompanhar o desenvolvimento no YouTube](https://www.youtube.com/@eddxp)**
+
+`ACTION ROGUELITE` · `PIXEL ART` · `SOLO DEV` · `HTML5 / JS` · `IN DEVELOPMENT`
+
+<a href="https://eddxp.itch.io/ram"><img src="https://img.itch.zone/aW1nLzMzNzI2ODA4LnBuZw==/original/6IPFm6.png" width="100%" alt="Arte oficial de RAM Memory Echo"></a>
+
+### Por que o RAM é diferente?
+
+- **Memory Echo:** teu próprio passado replica ações e luta contigo.
+- **Fusões de memórias:** combina emoções para criar habilidades e builds diferentes.
+- **Combate e exploração procedural:** inimigos, biomas, inventário espacial e chefes com mecânicas únicas.
+- **Do navegador ao produto comercial:** o projeto nasceu na Zero 2 One JAM #02 e está em desenvolvimento ativo.
+
+### Mais gameplay do rework
+
+- [Rework Gameplay](https://www.youtube.com/watch?v=pkelOffAEkM)
+- [Machine Graveyard](https://www.youtube.com/watch?v=yeTDMhPEwNc) · [Ghost City](https://www.youtube.com/watch?v=G1Oi4Vuk3uQ) · [Cyber Forest](https://www.youtube.com/watch?v=TD9yiOKwQKo)
+
+**Nota de desenvolvimento:** os vídeos apresentam a evolução atual do RAM. A versão jogável pública no itch.io ainda é o protótipo original da game jam, não a build mostrada nos vídeos.
+
+[Histórico da submissão na Game Jam](https://itch.io/jam/one-2-hundred-jam-02/rate/5584361)
+
+---
+
+## Sobre o desenvolvedor
+
 <div align="center">
 <img src="profile/crimson-header.svg" width="100%" alt="Eduardo Lavall Dias — Game Designer e Full Stack Developer, Santa Maria, RS">
 <p><a href="https://eduardolavall.github.io/portfolio/"><strong>PORTFÓLIO</strong></a> · <a href="https://eddxp.itch.io/"><strong>ITCH.IO</strong></a> · <a href="https://www.linkedin.com/in/eduardo-lavall-dias/"><strong>LINKEDIN</strong></a></p>
 </div>
-
-## RAM Memory Echo — projeto principal
-
-<a href="https://eddxp.itch.io/ram"><img src="https://img.itch.zone/aW1nLzMzNzI2ODA4LnBuZw==/original/6IPFm6.png" width="100%" alt="Arte oficial de RAM Memory Echo"></a>
-
-**Humanidade extinta. Memórias preservadas.**
-
-### ▶ GAMEPLAY MAIS RECENTE · Rework visual
-
-<a href="https://www.youtube.com/watch?v=Vp4nKaWDpWs"><img src="https://i.ytimg.com/vi/Vp4nKaWDpWs/hqdefault.jpg" width="100%" alt="Assistir à gameplay atualizada de RAM Memory Echo no YouTube"></a>
-
-**[▶ Assistir: Criei um jogo em que a IA transforma CEOs em monstros (2 min)](https://www.youtube.com/watch?v=Vp4nKaWDpWs)** · [Mais vídeos e shorts do desenvolvimento](https://www.youtube.com/@eddxp)
-
-O vídeo mostra a evolução visual e de gameplay do projeto em desenvolvimento. A versão jogável disponível no itch.io é o protótipo original da game jam, não a build mostrada no vídeo.
-
-Um roguelite de ação sci-fi desenvolvido individualmente, iniciado na Zero 2 One JAM #02 e em evolução para um produto comercial independente. A mecânica Memory Echo permite lutar ao lado de um eco temporal, interagir com o cenário e resolver puzzles; as armas e combinações de memórias ampliam as possibilidades a cada partida.
-
-<a href="https://eddxp.itch.io/ram"><img src="https://img.itch.zone/aW1hZ2UvNTU4NDM2MS8zMzcyMjkzOS5wbmc=/794x1000/NlAiMN.png" width="100%" alt="Captura real do RAM Memory Echo"></a>
-
-**[▶ Jogar o protótipo da jam](https://eddxp.itch.io/ram) · [Conhecer os sistemas](https://eduardolavall.github.io/portfolio/game-designer.html#ram) · [Submissão na Game Jam](https://itch.io/jam/one-2-hundred-jam-02/rate/5584361)**
 
 ## Jogos e experiências interativas
 
