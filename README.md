@@ -9,11 +9,19 @@
 
 **Humanidade extinta. Memórias preservadas.**
 
+### ▶ GAMEPLAY MAIS RECENTE · Rework visual
+
+<a href="https://www.youtube.com/watch?v=Vp4nKaWDpWs"><img src="https://i.ytimg.com/vi/Vp4nKaWDpWs/hqdefault.jpg" width="100%" alt="Assistir à gameplay atualizada de RAM Memory Echo no YouTube"></a>
+
+**[▶ Assistir: Criei um jogo em que a IA transforma CEOs em monstros (2 min)](https://www.youtube.com/watch?v=Vp4nKaWDpWs)** · [Mais vídeos e shorts do desenvolvimento](https://www.youtube.com/@eddxp)
+
+O vídeo mostra a evolução visual e de gameplay do projeto em desenvolvimento. A versão jogável disponível no itch.io é o protótipo original da game jam, não a build mostrada no vídeo.
+
 Um roguelite de ação sci-fi desenvolvido individualmente, iniciado na Zero 2 One JAM #02 e em evolução para um produto comercial independente. A mecânica Memory Echo permite lutar ao lado de um eco temporal, interagir com o cenário e resolver puzzles; as armas e combinações de memórias ampliam as possibilidades a cada partida.
 
 <a href="https://eddxp.itch.io/ram"><img src="https://img.itch.zone/aW1hZ2UvNTU4NDM2MS8zMzcyMjkzOS5wbmc=/794x1000/NlAiMN.png" width="100%" alt="Captura real do RAM Memory Echo"></a>
 
-**[▶ Jogar a demo](https://eddxp.itch.io/ram) · [Conhecer os sistemas](https://eduardolavall.github.io/portfolio/game-designer.html#ram) · [Submissão na Game Jam](https://itch.io/jam/one-2-hundred-jam-02/rate/5584361)**
+**[▶ Jogar o protótipo da jam](https://eddxp.itch.io/ram) · [Conhecer os sistemas](https://eduardolavall.github.io/portfolio/game-designer.html#ram) · [Submissão na Game Jam](https://itch.io/jam/one-2-hundred-jam-02/rate/5584361)**
 
 ## Jogos e experiências interativas
 
