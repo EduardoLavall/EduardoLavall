@@ -1,8 +1,4 @@
-# RAM MEMORY ECHO
-
-**O passado luta ao seu lado.**
-
-> Um roguelite de ação cyberpunk em pixel art. Humanidade extinta, memórias preservadas e CEOs transformados em chefes de um mundo dominado por IA. Desenvolvido individualmente por Eduardo Lavall Dias.
+# [RAM MEMORY ECHO](https://www.youtube.com/watch?v=Vp4nKaWDpWs)
 
 <a href="https://www.youtube.com/watch?v=Vp4nKaWDpWs"><img src="https://i.ytimg.com/vi/Vp4nKaWDpWs/hqdefault.jpg" width="100%" alt="Assista à gameplay mais recente de RAM Memory Echo — Criei um jogo em que a IA transforma CEOs em monstros"></a>
 
@@ -13,6 +9,10 @@
 `ACTION ROGUELITE` · `PIXEL ART` · `SOLO DEV` · `HTML5 / JS` · `IN DEVELOPMENT`
 
 <a href="https://eddxp.itch.io/ram"><img src="https://img.itch.zone/aW1nLzMzNzI2ODA4LnBuZw==/original/6IPFm6.png" width="100%" alt="Arte oficial de RAM Memory Echo"></a>
+
+**O passado luta ao seu lado.**
+
+Um roguelite de ação cyberpunk em pixel art. Humanidade extinta, memórias preservadas e CEOs transformados em chefes de um mundo dominado por IA. Desenvolvido individualmente por Eduardo Lavall Dias.
 
 ### Por que o RAM é diferente?
 
