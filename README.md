@@ -113,13 +113,18 @@ Um roguelite de ação cyberpunk em pixel art. Humanidade extinta, memórias pre
 | **Sicredi** · Desenvolvedor Full Stack / RPA | jan 2022 – mar 2023 | Laravel, Python, UiPath, Playwright, integrações e testes de APIs. |
 | **Tchêturbo Telecom** · Bolsista | out 2021 – jan 2022 | Coleta de dados, automações Python, APIs e monitoramento Zabbix. |
 
-### Conquistas e formação
+### Projetos, conquistas e formação
 
-- **1º lugar — Hackathon Multiversal Asten (2025)**
-- **RAM Memory Echo** — Zero 2 One JAM #02 (2026), desenvolvimento solo.
-- Unity e game design em projetos de equipe — GMTK e CTRL ALT JAM (2023).
-- Sistemas de Informação (em andamento) e trajetória em Jogos Digitais — UFN.
-- Técnico em Informática — IFSC. Curso de Desenvolvimento de Games — Exattus (2013).
+| Ano | Experiência |
+| --- | --- |
+| 2026 | Zero 2 One JAM #02 — **RAM Memory Echo**, desenvolvimento solo |
+| 2025 | **1º lugar — Hackathon Multiversal Asten** |
+| 2023 | GMTK Game Jam e CTRL ALT JAM — projetos em equipe, Unity e game design |
+| 2013 | Curso de Desenvolvedor de Games, Exattus — 59 horas |
+| Atualmente | Sistemas de Informação — Universidade Franciscana (UFN) |
+| | Técnico em Informática — IFSC |
+
+Também tenho trajetória de estudos em Jogos Digitais na UFN.
 
 ## Software e automação
 
