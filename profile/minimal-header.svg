@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="150" viewBox="0 0 960 150" role="img" aria-label="Eduardo Lavall Dias, Game Designer e Full Stack Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#101014"/>
+      <stop offset="1" stop-color="#0d090b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="100%" r="74%">
+      <stop stop-color="#ba2437" stop-opacity=".30"/>
+      <stop offset=".73" stop-color="#b12235" stop-opacity=".06"/>
+      <stop offset="1" stop-color="#b12235" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="150" rx="5" fill="url(#bg)"/>
+  <rect y="91" width="960" height="59" rx="5" fill="url(#glow)"/>
+  <text x="480" y="69" text-anchor="middle" fill="#f4f4f5" font-family="system-ui,Arial,sans-serif" font-weight="750" font-size="49" letter-spacing="-1.2">Eduardo Lavall Dias</text>
+  <text x="480" y="108" text-anchor="middle" fill="#ef6674" font-family="system-ui,Arial,sans-serif" font-weight="500" font-size="23">Game Designer &amp; Full Stack Developer</text>
+</svg>
