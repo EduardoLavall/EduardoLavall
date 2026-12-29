@@ -86,7 +86,7 @@ Um roguelite de ação cyberpunk em pixel art. Humanidade extinta, memórias pre
 <table>
   <tr>
     <td width="50%" valign="top"><a href="https://eddxp.itch.io/bitarena"><img src="https://img.itch.zone/aW1nLzI3NDE0ODM0LnBuZw==/original/aH3FSd.png" alt="BITARENA — imagem do projeto" width="100%"></a><br><strong><a href="https://eddxp.itch.io/bitarena">BITARENA</a></strong><br>Arena arcade multiplayer. Programador e Lead Game Designer.</td>
-    <td width="50%" valign="top"><a href="https://github.com/EduardoLavall/blockbound"><img src="https://eduardolavall.github.io/portfolio/imagens/portfolio/blockbound.jpg" alt="Blockbound — imagem do projeto" width="100%"></a><br><strong><a href="https://github.com/EduardoLavall/blockbound">Blockbound</a></strong><br>FPS voxel, defesa de base e roguelite.</td>
+    <td width="50%" valign="top"><a href="https://mayfbastos.itch.io/penas-polvora"><img src="https://eduardolavall.github.io/portfolio/imagens/penas.png" alt="Penas &amp; Pólvora — capa original" width="100%"></a><br><strong><a href="https://mayfbastos.itch.io/penas-polvora">Penas &amp; Pólvora</a></strong><br>CTRL ALT JAM · Unity. Lead Game Designer e direção criativa.</td>
   </tr>
 </table>
 
@@ -103,7 +103,7 @@ Um roguelite de ação cyberpunk em pixel art. Humanidade extinta, memórias pre
   </tr>
 </table>
 
-**Game jams em equipe:** [Penas & Pólvora — CTRL ALT JAM](https://mayfbastos.itch.io/penas-polvora) · [Zario is Alive — GMTK Game Jam 2023](https://itch.io/jam/gmtk-2023/rate/2155877)
+**Outra game jam em equipe:** [Zario is Alive — GMTK Game Jam 2023](https://itch.io/jam/gmtk-2023/rate/2155877)
 
 [Todos os jogos no itch.io](https://eddxp.itch.io/) · [Portfólio de game design](https://eduardolavall.github.io/portfolio/game-designer.html)
 
