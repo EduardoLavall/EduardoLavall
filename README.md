@@ -104,27 +104,19 @@ Um roguelite de ação cyberpunk em pixel art. Humanidade extinta, memórias pre
 
 ## Experiência e conquistas
 
-### Experiência profissional
-
-| Empresa | Período | Atuação |
-| --- | --- | --- |
-| **Zeit** · Desenvolvedor Full Stack | mar 2026 – atual | Go, React, TypeScript, PostgreSQL, APIs REST, Keycloak e automação Python. |
-| **Zorgen** · Desenvolvedor Full Stack | abr – set 2024 | APIs Flask/Django, automação de documentos, PostgreSQL e Docker. |
-| **Sicredi** · Desenvolvedor Full Stack / RPA | jan 2022 – mar 2023 | Laravel, Python, UiPath, Playwright, integrações e testes de APIs. |
-| **Tchêturbo Telecom** · Bolsista | out 2021 – jan 2022 | Coleta de dados, automações Python, APIs e monitoramento Zabbix. |
-
-### Projetos, conquistas e formação
-
-| Ano | Experiência |
+| Período | Experiência |
 | --- | --- |
-| 2026 | Zero 2 One JAM #02 — **RAM Memory Echo**, desenvolvimento solo |
+| Atualmente | **Sistemas de Informação — UFN** · em andamento; trajetória em Jogos Digitais |
+| dez 2026 | **RAM Memory Echo — Zero 2 One JAM #02** · desenvolvimento solo |
+| mar 2026 – atual | **Zeit — Desenvolvedor Full Stack**<br>Go, React, TypeScript, PostgreSQL, APIs REST, Keycloak e automação Python |
 | 2025 | **1º lugar — Hackathon Multiversal Asten** |
-| 2023 | GMTK Game Jam e CTRL ALT JAM — projetos em equipe, Unity e game design |
-| 2013 | Curso de Desenvolvedor de Games, Exattus — 59 horas |
-| Atualmente | Sistemas de Informação — Universidade Franciscana (UFN) |
-| | Técnico em Informática — IFSC |
+| abr – set 2024 | **Zorgen — Desenvolvedor Full Stack**<br>APIs Flask/Django, automação de documentos, PostgreSQL e Docker |
+| 2023 | **GMTK Game Jam e CTRL ALT JAM** · projetos em equipe, Unity e game design |
+| jan 2022 – mar 2023 | **Sicredi — Desenvolvedor Full Stack / RPA**<br>Laravel, Python, UiPath, Playwright, integrações e testes de APIs |
+| out 2021 – jan 2022 | **Tchêturbo Telecom — Bolsista**<br>Coleta de dados, automações Python, APIs e monitoramento Zabbix |
+| 2013 | **Curso de Desenvolvedor de Games — Exattus** · 59 horas |
 
-Também tenho trajetória de estudos em Jogos Digitais na UFN.
+**Formação técnica:** Técnico em Informática — IFSC.
 
 ## Software e automação
 
