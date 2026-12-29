@@ -81,20 +81,27 @@ Um roguelite de ação cyberpunk em pixel art. Humanidade extinta, memórias pre
 <p><a href="https://eduardolavall.github.io/portfolio/"><strong>PORTFÓLIO</strong></a> · <a href="https://eddxp.itch.io/"><strong>ITCH.IO</strong></a> · <a href="https://www.linkedin.com/in/eduardo-lavall-dias/"><strong>LINKEDIN</strong></a></p>
 </div>
 
-## Jogos e experiências interativas
+## Projetos em destaque
+
+### Jogos e experiências interativas
 
 <table>
   <tr>
     <td width="50%" valign="top"><a href="https://eddxp.itch.io/bitarena"><img src="https://img.itch.zone/aW1nLzI3NDE0ODM0LnBuZw==/original/aH3FSd.png" alt="BITARENA — imagem do projeto" width="100%"></a><br><strong><a href="https://eddxp.itch.io/bitarena">BITARENA</a></strong><br>Arena arcade multiplayer. Programador e Lead Game Designer.</td>
-    <td width="50%" valign="top"><a href="https://eddxp.itch.io/kitsune"><img src="https://eduardolavall.github.io/portfolio/imagens/portfolio/kitsune.jpg" alt="Kitsune — imagem do projeto" width="100%"></a><br><strong><a href="https://eddxp.itch.io/kitsune">Kitsune</a></strong><br>Aventura 2D em equipe. Lead Game Designer e programador.</td>
-  </tr>
-  <tr>
     <td width="50%" valign="top"><a href="https://github.com/EduardoLavall/blockbound"><img src="https://eduardolavall.github.io/portfolio/imagens/portfolio/blockbound.jpg" alt="Blockbound — imagem do projeto" width="100%"></a><br><strong><a href="https://github.com/EduardoLavall/blockbound">Blockbound</a></strong><br>FPS voxel, defesa de base e roguelite.</td>
-    <td width="50%" valign="top"><a href="https://github.com/EduardoLavall/farmInvasion"><img src="https://eduardolavall.github.io/portfolio/imagens/portfolio/farm-invasion.jpg" alt="Farm Invasion — imagem do projeto" width="100%"></a><br><strong><a href="https://github.com/EduardoLavall/farmInvasion">Farm Invasion</a></strong><br>Cultivo, economia e sobrevivência noturna.</td>
+  </tr>
+</table>
+
+### Software e interfaces
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="https://verttigo.vercel.app/"><img src="profile/verttigo-preview.jpg" alt="Captura real do site VERTTIGO" width="100%"></a><br><strong><a href="https://verttigo.vercel.app/">VERTTIGO</a></strong><br>Site musical com identidade audiovisual, visualizer e integração Spotify.</td>
+    <td width="50%" valign="top"><a href="https://rubinktattoo.vercel.app/"><img src="profile/rubink-preview.jpg" alt="Captura real do site Rubink Tattoo" width="100%"></a><br><strong><a href="https://rubinktattoo.vercel.app/">Rubink Tattoo</a></strong><br>Portfólio profissional com galeria dinâmica e agendamento.</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="https://github.com/EduardoLavall/do-zero-ao-jogo-workshop"><img src="https://eduardolavall.github.io/portfolio/imagens/portfolio/do-zero-ao-jogo.jpg" alt="Do Zero ao Jogo — imagem do projeto" width="100%"></a><br><strong><a href="https://github.com/EduardoLavall/do-zero-ao-jogo-workshop">Do Zero ao Jogo</a></strong><br>Workshop interativo de introdução aos games.</td>
     <td width="50%" valign="top"><a href="https://github.com/EduardoLavall/GranaXP"><img src="https://raw.githubusercontent.com/EduardoLavall/GranaXP/main/tests/artifacts/demo-painel-1366x768.png" alt="GranaXP — imagem do projeto" width="100%"></a><br><strong><a href="https://github.com/EduardoLavall/GranaXP">GranaXP</a></strong><br>Finanças pessoais com missões e progressão gamificada.</td>
+    <td width="50%" valign="top"><a href="https://eduardolavall.github.io/placar-truco-gauderio/"><img src="https://eduardolavall.github.io/portfolio/imagens/portfolio/placar-do-galpao.jpg" alt="Captura real do Placar do Galpão" width="100%"></a><br><strong><a href="https://eduardolavall.github.io/placar-truco-gauderio/">Placar do Galpão</a></strong><br>Placar mobile-first com histórico, regras e sorteio animado.</td>
   </tr>
 </table>
 
@@ -118,12 +125,9 @@ Também tenho trajetória de estudos em Jogos Digitais na UFN e experiência pro
 
 Atuo em desenvolvimento full stack, integrações de sistemas, APIs, automações e interfaces operacionais. Uso essa experiência para transformar ideias em protótipos e produtos.
 
-- [VERTTIGO](https://verttigo.vercel.app/) — site artístico e visualização audiovisual
-- [Rubink Tattoo](https://rubinktattoo.vercel.app/) — portfólio digital interativo
 - [CompressorPDF API](https://github.com/EduardoLavall/compressorPDF) — automação de documentos e compressão
 - [EdTech PC Controller](https://github.com/EduardoLavall/EdTechPCcontroller) — controle remoto via WebSocket
 - [Validador de dados RPA](https://github.com/EduardoLavall/validador-de-dados-RPA-em-python) — validação e relatórios
-- [Placar do Galpão](https://github.com/EduardoLavall/placar-truco-gauderio) — interface mobile-first para truco
 
 [Experiência profissional completa](https://eduardolavall.github.io/portfolio/fullstack.html)
 
