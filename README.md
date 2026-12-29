@@ -24,29 +24,24 @@ Um roguelite de ação cyberpunk em pixel art. Humanidade extinta, memórias pre
 - **Combate e exploração procedural:** inimigos, biomas, inventário espacial e chefes com mecânicas únicas.
 - **Do navegador ao produto comercial:** o projeto nasceu na Zero 2 One JAM #02 e está em desenvolvimento ativo.
 
-### Gameplay
+### Galeria RAM
 
 <table>
   <tr>
     <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/cyber-forest.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/cyber-forest.webp" alt="Cyber Forest — gameplay real do RAM" width="100%"></a><br><strong>Cyber Forest</strong></td>
+    <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/lootbox-jackpot.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/lootbox-jackpot.webp" alt="Lootbox · Jackpot — gameplay real do RAM" width="100%"></a><br><strong>Lootbox · Jackpot</strong></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/memory-fusion.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/memory-fusion.webp" alt="Fusão de RAMs — gameplay real do RAM" width="100%"></a><br><strong>Fusão de RAMs</strong></td>
     <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/ghost-city.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/ghost-city.webp" alt="Ghost City — gameplay real do RAM" width="100%"></a><br><strong>Ghost City</strong></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/infernal-foundry.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/infernal-foundry.webp" alt="Infernal Foundry — gameplay real do RAM" width="100%"></a><br><strong>Infernal Foundry</strong></td>
+    <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/frozen-network.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/frozen-network.webp" alt="Frozen Network — gameplay real do RAM" width="100%"></a><br><strong>Frozen Network</strong></td>
     <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/boss-jensung.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/boss-jensung.webp" alt="Jensung — Boss — gameplay real do RAM" width="100%"></a><br><strong>Jensung — Boss</strong></td>
   </tr>
-</table>
-
-### Sistemas e interfaces
-
-<table>
   <tr>
-    <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/inventory.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/inventory.webp" alt="Inventário e equipamentos — gameplay real do RAM" width="100%"></a><br><strong>Inventário e equipamentos</strong></td>
-    <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/memory-fusion.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/memory-fusion.webp" alt="Fusão de RAMs — gameplay real do RAM" width="100%"></a><br><strong>Fusão de RAMs</strong></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/lootbox-jackpot.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/lootbox-jackpot.webp" alt="Lootbox · Jackpot — gameplay real do RAM" width="100%"></a><br><strong>Lootbox · Jackpot</strong></td>
     <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/shop.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/shop.webp" alt="Loja e economia — gameplay real do RAM" width="100%"></a><br><strong>Loja e economia</strong></td>
+    <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/infernal-foundry.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/infernal-foundry.webp" alt="Infernal Foundry — gameplay real do RAM" width="100%"></a><br><strong>Infernal Foundry</strong></td>
   </tr>
 </table>
 
