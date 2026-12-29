@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="172" viewBox="0 0 960 172" role="img" aria-label="Eduardo Lavall — Game Designer e Full Stack Developer">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#101013"/><stop offset=".72" stop-color="#0a0a0c"/><stop offset="1" stop-color="#18090d"/>
+    </linearGradient>
+    <radialGradient id="ember" cx="79%" cy="100%" r="55%">
+      <stop stop-color="#e32e43" stop-opacity=".30"/><stop offset=".50" stop-color="#a9152b" stop-opacity=".10"/><stop offset="1" stop-color="#9c152b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff6572"/><stop offset="1" stop-color="#df354b"/></linearGradient>
+  </defs>
+  <rect width="960" height="172" rx="6" fill="url(#base)"/>
+  <rect width="960" height="172" rx="6" fill="url(#ember)"/>
+  <text x="35" y="33" font-family="monospace" font-size="16" font-weight="700" letter-spacing="3" fill="#ef5868">EDDXP</text>
+  <text x="32" y="95" font-family="system-ui,Arial,sans-serif" font-size="54" font-weight="750" letter-spacing="-1.7" fill="#f5f4f4">Eduardo <tspan fill="url(#red)">Lavall</tspan></text>
+  <text x="36" y="130" font-family="system-ui,Arial,sans-serif" font-size="22" font-weight="450" letter-spacing=".2" fill="#c0b5b7">Game Designer <tspan fill="#e4475a">&amp;</tspan> Full Stack Developer</text>
+</svg>

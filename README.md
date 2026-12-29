@@ -1,5 +1,5 @@
 <div align="center">
-<img src="profile/minimal-header-v2.svg" width="100%" alt="Eduardo Lavall Dias — Game Designer e Full Stack Developer">
+<img src="profile/minimal-header-v3.svg" width="100%" alt="Eduardo Lavall — Game Designer e Full Stack Developer">
 <p><a href="https://eduardolavall.github.io/portfolio/">Portfólio</a> · <a href="https://eddxp.itch.io/">itch.io</a> · <a href="https://www.linkedin.com/in/eduardo-lavall-dias/">LinkedIn</a></p>
 </div>
 
