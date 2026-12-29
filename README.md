@@ -1,3 +1,8 @@
+<div align="center">
+<img src="profile/crimson-header.svg" width="100%" alt="Eduardo Lavall Dias — Game Designer e Full Stack Developer">
+<p><a href="https://eduardolavall.github.io/portfolio/">Portfólio</a> · <a href="https://eddxp.itch.io/">itch.io</a> · <a href="https://www.linkedin.com/in/eduardo-lavall-dias/">LinkedIn</a></p>
+</div>
+
 # [RAM MEMORY ECHO](https://www.youtube.com/watch?v=Vp4nKaWDpWs)
 
 <a href="https://www.youtube.com/watch?v=Vp4nKaWDpWs"><img src="https://i.ytimg.com/vi/Vp4nKaWDpWs/hqdefault.jpg" width="100%" alt="Assista à gameplay mais recente de RAM Memory Echo — Criei um jogo em que a IA transforma CEOs em monstros"></a>
@@ -73,13 +78,6 @@ Um roguelite de ação cyberpunk em pixel art. Humanidade extinta, memórias pre
 [Histórico da submissão na Game Jam](https://itch.io/jam/one-2-hundred-jam-02/rate/5584361)
 
 ---
-
-## Sobre o desenvolvedor
-
-<div align="center">
-<img src="profile/crimson-header.svg" width="100%" alt="Eduardo Lavall Dias — Game Designer e Full Stack Developer, Santa Maria, RS">
-<p><a href="https://eduardolavall.github.io/portfolio/"><strong>PORTFÓLIO</strong></a> · <a href="https://eddxp.itch.io/"><strong>ITCH.IO</strong></a> · <a href="https://www.linkedin.com/in/eduardo-lavall-dias/"><strong>LINKEDIN</strong></a></p>
-</div>
 
 ## Projetos em destaque
 
