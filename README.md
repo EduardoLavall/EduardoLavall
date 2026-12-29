@@ -19,20 +19,12 @@ Um roguelite de ação cyberpunk em pixel art. Humanidade extinta, memórias pre
 - **Combate e exploração procedural:** inimigos, biomas, inventário espacial e chefes com mecânicas únicas.
 - **Do navegador ao produto comercial:** o projeto nasceu na Zero 2 One JAM #02 e está em desenvolvimento ativo.
 
-### 7 biomas reworkados
+### Gameplay
 
 <table>
   <tr>
     <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/cyber-forest.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/cyber-forest.webp" alt="Cyber Forest — gameplay real do RAM" width="100%"></a><br><strong>Cyber Forest</strong></td>
-    <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/machine-graveyard.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/machine-graveyard.webp" alt="Machine Graveyard — gameplay real do RAM" width="100%"></a><br><strong>Machine Graveyard</strong></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/flooded-archive.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/flooded-archive.webp" alt="Flooded Archive — gameplay real do RAM" width="100%"></a><br><strong>Flooded Archive</strong></td>
-    <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/silicon-desert.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/silicon-desert.webp" alt="Silicon Desert — gameplay real do RAM" width="100%"></a><br><strong>Silicon Desert</strong></td>
-  </tr>
-  <tr>
     <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/ghost-city.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/ghost-city.webp" alt="Ghost City — gameplay real do RAM" width="100%"></a><br><strong>Ghost City</strong></td>
-    <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/frozen-network.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/frozen-network.webp" alt="Frozen Network — gameplay real do RAM" width="100%"></a><br><strong>Frozen Network</strong></td>
   </tr>
   <tr>
     <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/infernal-foundry.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/infernal-foundry.webp" alt="Infernal Foundry — gameplay real do RAM" width="100%"></a><br><strong>Infernal Foundry</strong></td>
@@ -50,10 +42,6 @@ Um roguelite de ação cyberpunk em pixel art. Humanidade extinta, memórias pre
   <tr>
     <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/lootbox-jackpot.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/lootbox-jackpot.webp" alt="Lootbox · Jackpot — gameplay real do RAM" width="100%"></a><br><strong>Lootbox · Jackpot</strong></td>
     <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/shop.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/shop.webp" alt="Loja e economia — gameplay real do RAM" width="100%"></a><br><strong>Loja e economia</strong></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/inventory-full.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/inventory-full.webp" alt="Gerenciamento da mochila — gameplay real do RAM" width="100%"></a><br><strong>Gerenciamento da mochila</strong></td>
-    <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/level-up.webp"><img src="https://raw.githubusercontent.com/EduardoLavall/portfolio/main/assets/ram-gallery/level-up.webp" alt="Level up · Escolha de chips — gameplay real do RAM" width="100%"></a><br><strong>Level up · Escolha de chips</strong></td>
   </tr>
 </table>
 
