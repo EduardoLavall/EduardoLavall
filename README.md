@@ -94,8 +94,8 @@ Um roguelite de ação cyberpunk em pixel art. Humanidade extinta, memórias pre
 
 <table>
   <tr>
-    <td width="50%" valign="top"><a href="https://verttigo.vercel.app/"><img src="profile/verttigo-preview.jpg" alt="Captura real do site VERTTIGO" width="100%"></a><br><strong><a href="https://verttigo.vercel.app/">VERTTIGO</a></strong><br>Site musical com identidade audiovisual, visualizer e integração Spotify.</td>
-    <td width="50%" valign="top"><a href="https://rubinktattoo.vercel.app/"><img src="profile/rubink-preview.jpg" alt="Captura real do site Rubink Tattoo" width="100%"></a><br><strong><a href="https://rubinktattoo.vercel.app/">Rubink Tattoo</a></strong><br>Portfólio profissional com galeria dinâmica e agendamento.</td>
+    <td width="50%" valign="top"><a href="https://verttigo.vercel.app/"><img src="profile/verttigo-preview-hd.jpg" alt="Captura real do site VERTTIGO" width="100%"></a><br><strong><a href="https://verttigo.vercel.app/">VERTTIGO</a></strong><br>Site musical com identidade audiovisual, visualizer e integração Spotify.</td>
+    <td width="50%" valign="top"><a href="https://rubinktattoo.vercel.app/"><img src="profile/rubink-preview-hd.jpg" alt="Captura real do site Rubink Tattoo" width="100%"></a><br><strong><a href="https://rubinktattoo.vercel.app/">Rubink Tattoo</a></strong><br>Portfólio profissional com galeria dinâmica e agendamento.</td>
   </tr>
   <tr>
     <td width="50%" valign="top"><a href="https://github.com/EduardoLavall/GranaXP"><img src="https://raw.githubusercontent.com/EduardoLavall/GranaXP/main/tests/artifacts/demo-painel-1366x768.png" alt="GranaXP — imagem do projeto" width="100%"></a><br><strong><a href="https://github.com/EduardoLavall/GranaXP">GranaXP</a></strong><br>Finanças pessoais com missões e progressão gamificada.</td>
