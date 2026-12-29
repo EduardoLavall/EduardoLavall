@@ -114,9 +114,8 @@ Um roguelite de ação cyberpunk em pixel art. Humanidade extinta, memórias pre
 | 2023 | **GMTK Game Jam e CTRL ALT JAM** · projetos em equipe, Unity e game design |
 | jan 2022 – mar 2023 | **Sicredi — Desenvolvedor Full Stack / RPA**<br>Laravel, Python, UiPath, Playwright, integrações e testes de APIs |
 | out 2021 – jan 2022 | **Tchêturbo Telecom — Bolsista**<br>Coleta de dados, automações Python, APIs e monitoramento Zabbix |
+| 2015 – 2018 | **IFSC — Técnico em Informática integrado ao Ensino Médio** |
 | 2013 | **Curso de Desenvolvedor de Games — Exattus** · 59 horas |
-
-**Formação técnica:** Técnico em Informática — IFSC.
 
 ## Software e automação
 
